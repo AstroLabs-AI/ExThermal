@@ -1,0 +1,11 @@
+{
+  "type": "exthermal:sieving",
+  "conditions": [ { "type": "forge:mod_loaded", "modid": "wasteland" } ],
+  "input": { "item": "wasteland:wasteland_block" },
+  "mesh": { "tag": "exthermal:mesh_tier/copper" },
+  "results": [
+    { "item": "minecraft:iron_nugget", "count": 1, "chance": 0.12 }
+  ],
+  "energy": 2400,
+  "time": 140
+}

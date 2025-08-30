@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "exthermal:plant_fiber" },
+    { "item": "exthermal:plant_fiber" },
+    { "item": "exthermal:plant_fiber" }
+  ],
+  "result": {
+    "item": "minecraft:string",
+    "count": 1
+  }
+}

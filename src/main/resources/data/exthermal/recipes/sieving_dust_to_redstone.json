@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "exthermal:dust" },
+  "mesh": { "tag": "exthermal:mesh_tier/tin" },
+  "results": [
+    { "item": "minecraft:redstone", "count": 1, "chance": 0.15 }
+  ],
+  "energy": 2400,
+  "time": 140
+}

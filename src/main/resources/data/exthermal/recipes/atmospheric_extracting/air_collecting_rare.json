@@ -1,0 +1,12 @@
+{
+  "type": "exthermal:atmospheric_extracting",
+  "energy": 1000,
+  "time": 400,
+  "results": [
+    { "item": "minecraft:phantom_membrane", "count": 1, "chance": 0.05 },
+    { "item": "minecraft:amethyst_shard", "count": 1, "chance": 0.08 },
+    { "item": "minecraft:string", "count": 1, "chance": 0.25 },
+    { "item": "minecraft:feather", "count": 1, "chance": 0.25 }
+  ],
+  "result": { "item": "minecraft:feather" }
+}

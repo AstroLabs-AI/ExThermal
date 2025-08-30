@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": { "item": "exthermal:sieve" },
+    "title": { "translate": "advancements.exthermal.root.title" },
+    "description": { "translate": "advancements.exthermal.root.desc" },
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_sieve": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": [ "exthermal:sieve" ] } ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:gravel" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:coal", "count": 1, "chance": 1.0 }
+  ],
+  "energy": 1200,
+  "time": 80
+}

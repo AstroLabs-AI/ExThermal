@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:gravel" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:flint", "count": 1, "chance": 1.0 }
+  ],
+  "energy": 800,
+  "time": 60
+}

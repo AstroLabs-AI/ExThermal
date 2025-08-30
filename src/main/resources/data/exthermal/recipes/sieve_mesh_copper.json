@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C C",
+    " m ",
+    "C C"
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "m": { "item": "exthermal:sieve_mesh_string" }
+  },
+  "result": { "item": "exthermal:sieve_mesh_copper" }
+}

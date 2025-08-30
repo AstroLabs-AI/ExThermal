@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F F",
+    " m ",
+    "F F"
+  ],
+  "key": {
+    "F": { "item": "minecraft:flint" },
+    "m": { "item": "exthermal:sieve_mesh_string" }
+  },
+  "result": { "item": "exthermal:sieve_mesh_flint" }
+}

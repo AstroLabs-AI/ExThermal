@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "exthermal:block/atmospheric_extractor", "y": 180 },
+    "facing=south": { "model": "exthermal:block/atmospheric_extractor" },
+    "facing=west":  { "model": "exthermal:block/atmospheric_extractor", "y": 90 },
+    "facing=east":  { "model": "exthermal:block/atmospheric_extractor", "y": 270 }
+  }
+}

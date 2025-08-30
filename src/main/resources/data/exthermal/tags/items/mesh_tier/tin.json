@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "exthermal:sieve_mesh_tin",
+    "exthermal:sieve_mesh_invar",
+    "exthermal:sieve_mesh_signalum",
+    "exthermal:sieve_mesh_enderium"
+  ]
+}

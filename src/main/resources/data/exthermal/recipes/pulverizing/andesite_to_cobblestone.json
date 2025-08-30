@@ -1,0 +1,7 @@
+{
+  "type": "exthermal:pulverizing",
+  "input": { "item": "minecraft:andesite" },
+  "result": { "item": "minecraft:cobblestone", "count": 1 },
+  "energy": 600,
+  "time": 120
+}

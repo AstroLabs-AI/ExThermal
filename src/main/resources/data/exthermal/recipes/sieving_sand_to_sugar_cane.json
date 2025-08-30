@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:sand" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:sugar_cane", "count": 1, "chance": 0.10 }
+  ],
+  "energy": 1200,
+  "time": 80
+}

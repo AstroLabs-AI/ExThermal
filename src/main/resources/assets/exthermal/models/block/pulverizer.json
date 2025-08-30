@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "exthermal:block/pulverizer_top",
+    "front": "exthermal:block/pulverizer_front",
+    "side": "exthermal:block/pulverizer_side"
+  }
+}

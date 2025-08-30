@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "E E",
+    " m ",
+    "E E"
+  ],
+  "key": {
+    "E": { "tag": "forge:ingots/enderium" },
+    "m": { "item": "exthermal:sieve_mesh_signalum" }
+  },
+  "result": { "item": "exthermal:sieve_mesh_enderium" }
+}

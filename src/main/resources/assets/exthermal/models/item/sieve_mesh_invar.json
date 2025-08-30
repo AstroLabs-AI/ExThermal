@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "exthermal:item/sieve_mesh_invar"
+  }
+}

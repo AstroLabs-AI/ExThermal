@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": { "type": "forge:mod_loaded", "modid": "wasteland" }
+    }
+  ],
+  "pattern": [
+    "CC",
+    "SC",
+    " S"
+  ],
+  "key": {
+    "C": { "tag": "exthermal:stone_hammer_head" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "item": "exthermal:hammer_stone" }
+}

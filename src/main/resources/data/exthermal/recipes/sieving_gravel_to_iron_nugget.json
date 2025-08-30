@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:gravel" },
+  "mesh": { "tag": "exthermal:mesh_tier/copper" },
+  "results": [
+    { "item": "minecraft:iron_nugget", "count": 1, "chance": 1.0 }
+  ],
+  "energy": 2400,
+  "time": 120
+}

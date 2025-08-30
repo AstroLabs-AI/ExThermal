@@ -1,0 +1,7 @@
+{
+  "type": "exthermal:pulverizing",
+  "input": { "tag": "minecraft:wool" },
+  "result": { "item": "minecraft:string", "count": 2 },
+  "energy": 300,
+  "time": 80
+}

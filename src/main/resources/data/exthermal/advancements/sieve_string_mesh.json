@@ -1,0 +1,23 @@
+{
+  "parent": "exthermal:root",
+  "display": {
+    "icon": { "item": "exthermal:sieve_mesh_string" },
+    "title": { "translate": "advancements.exthermal.sieve_string_mesh.title" },
+    "description": { "translate": "advancements.exthermal.sieve_string_mesh.desc" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_sieve_and_mesh": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "exthermal:sieve" ] },
+          { "items": [ "exthermal:sieve_mesh_string" ] }
+        ]
+      }
+    }
+  }
+}

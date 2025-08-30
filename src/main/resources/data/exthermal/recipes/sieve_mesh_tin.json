@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    " m ",
+    "T T"
+  ],
+  "key": {
+    "T": { "tag": "forge:ingots/tin" },
+    "m": { "item": "exthermal:sieve_mesh_copper" }
+  },
+  "result": { "item": "exthermal:sieve_mesh_tin" }
+}

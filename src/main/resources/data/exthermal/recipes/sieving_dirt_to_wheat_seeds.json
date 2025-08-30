@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:dirt" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:wheat_seeds", "count": 1, "chance": 1.0 }
+  ],
+  "energy": 400,
+  "time": 40
+}

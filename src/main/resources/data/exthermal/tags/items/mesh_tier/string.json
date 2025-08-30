@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:string",
+    "exthermal:sieve_mesh_string",
+    "exthermal:sieve_mesh_flint",
+    "exthermal:sieve_mesh_iron",
+    "exthermal:sieve_mesh_lead",
+    "exthermal:sieve_mesh_diamond",
+    "exthermal:sieve_mesh_copper",
+    "exthermal:sieve_mesh_tin",
+    "exthermal:sieve_mesh_invar",
+    "exthermal:sieve_mesh_signalum",
+    "exthermal:sieve_mesh_enderium"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "exthermal:sieve_mesh_lead",
+    "exthermal:sieve_mesh_diamond"
+  ]
+}

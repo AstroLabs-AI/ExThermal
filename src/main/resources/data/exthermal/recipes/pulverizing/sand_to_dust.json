@@ -1,0 +1,7 @@
+{
+  "type": "exthermal:pulverizing",
+  "input": { "item": "minecraft:sand" },
+  "result": { "item": "exthermal:dust", "count": 1 },
+  "energy": 600,
+  "time": 120
+}

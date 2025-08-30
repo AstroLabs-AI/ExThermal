@@ -1,0 +1,12 @@
+{
+  "type": "exthermal:sieving",
+  "conditions": [ { "type": "forge:mod_loaded", "modid": "wasteland" } ],
+  "input": { "item": "wasteland:wasteland_block" },
+  "mesh": { "tag": "exthermal:mesh_tier/tin" },
+  "results": [
+    { "item": "minecraft:gold_nugget", "count": 1, "chance": 0.12 },
+    { "item": "minecraft:gunpowder",  "count": 1, "chance": 0.12 }
+  ],
+  "energy": 2400,
+  "time": 140
+}

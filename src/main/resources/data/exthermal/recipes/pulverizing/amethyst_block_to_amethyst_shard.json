@@ -1,0 +1,7 @@
+{
+  "type": "exthermal:pulverizing",
+  "input": { "item": "minecraft:amethyst_block" },
+  "result": { "item": "minecraft:amethyst_shard", "count": 4 },
+  "energy": 400,
+  "time": 80
+}

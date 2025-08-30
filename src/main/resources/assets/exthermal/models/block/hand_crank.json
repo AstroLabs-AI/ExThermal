@@ -1,0 +1,48 @@
+{
+  "textures": {
+    "base": "exthermal:block/hand_crank_base",
+    "handle": "exthermal:block/hand_crank_handle",
+    "particle": "exthermal:block/hand_crank_base"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [0, 0, 0],
+      "to": [16, 4, 16],
+      "faces": {
+        "down": { "texture": "#base", "cullface": "down" },
+        "up":   { "texture": "#base" },
+        "north":{ "texture": "#base" },
+        "south":{ "texture": "#base" },
+        "west": { "texture": "#base" },
+        "east": { "texture": "#base" }
+      }
+    },
+    {
+      "name": "post",
+      "from": [6, 4, 6],
+      "to": [10, 12, 10],
+      "faces": {
+        "down": { "texture": "#handle" },
+        "up":   { "texture": "#handle" },
+        "north":{ "texture": "#handle" },
+        "south":{ "texture": "#handle" },
+        "west": { "texture": "#handle" },
+        "east": { "texture": "#handle" }
+      }
+    },
+    {
+      "name": "grip",
+      "from": [10, 8, 7],
+      "to": [16, 10, 9],
+      "faces": {
+        "down": { "texture": "#handle" },
+        "up":   { "texture": "#handle" },
+        "north":{ "texture": "#handle" },
+        "south":{ "texture": "#handle" },
+        "west": { "texture": "#handle" },
+        "east": { "texture": "#handle" }
+      }
+    }
+  ]
+}

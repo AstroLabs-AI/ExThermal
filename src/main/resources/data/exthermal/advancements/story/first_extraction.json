@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": { "item": "exthermal:atmospheric_extractor" },
+    "title": { "translate": "advancements.exthermal.atmospheric_extractor.extract.title" },
+    "description": { "translate": "advancements.exthermal.atmospheric_extractor.extract.desc" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "exthermal:story/craft_atmospheric_extractor",
+  "criteria": {
+    "has_air_outputs": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": [ "minecraft:string", "minecraft:feather", "minecraft:snowball", "minecraft:stick" ] }
+        ]
+      }
+    }
+  },
+  "rewards": {}
+}

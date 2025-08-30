@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:gravel" },
+  "mesh": { "tag": "exthermal:mesh_tier/tin" },
+  "results": [
+    { "item": "minecraft:gold_nugget", "count": 1, "chance": 0.12 }
+  ],
+  "energy": 2400,
+  "time": 140
+}

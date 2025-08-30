@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    " m ",
+    "S S"
+  ],
+  "key": {
+    "S": { "tag": "forge:ingots/signalum" },
+    "m": { "item": "exthermal:sieve_mesh_invar" }
+  },
+  "result": { "item": "exthermal:sieve_mesh_signalum" }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "exthermal:craft_coal_generator",
+  "display": {
+    "icon": { "item": "minecraft:iron_nugget" },
+    "title": { "translate": "advancements.exthermal.first_metal_nugget.title" },
+    "description": { "translate": "advancements.exthermal.first_metal_nugget.desc" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": [ "minecraft:iron_nugget" ] } ]
+      }
+    },
+    "gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": [ "minecraft:gold_nugget" ] } ]
+      }
+    }
+  },
+  "requirements": [ [ "iron", "gold" ] ]
+}

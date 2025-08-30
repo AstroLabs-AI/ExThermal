@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    " S ",
+    "B B"
+  ],
+  "key": {
+    "B": { "item": "minecraft:brick" },
+    "S": { "item": "minecraft:string" }
+  },
+  "result": { "item": "exthermal:ceramic_filter", "count": 1 }
+}

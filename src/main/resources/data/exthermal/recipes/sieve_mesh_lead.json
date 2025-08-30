@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "L L",
+    " m ",
+    "L L"
+  ],
+  "key": {
+    "L": { "tag": "forge:ingots/lead" },
+    "m": { "item": "exthermal:sieve_mesh_iron" }
+  },
+  "result": { "item": "exthermal:sieve_mesh_lead" }
+}

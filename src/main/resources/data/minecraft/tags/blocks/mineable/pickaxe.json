@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "exthermal:sieve",
+    "exthermal:pulverizer",
+    "exthermal:debug_generator",
+    "exthermal:coal_generator"
+  ]
+}

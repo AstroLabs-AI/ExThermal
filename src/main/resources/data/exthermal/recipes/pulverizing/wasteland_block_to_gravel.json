@@ -1,0 +1,9 @@
+{
+  "type": "exthermal:pulverizing",
+  "conditions": [ { "type": "forge:mod_loaded", "modid": "wasteland" } ],
+  "input": { "item": "wasteland:wasteland_block" },
+  "result": { "item": "minecraft:gravel", "count": 1 },
+  "energy": 1000,
+  "time": 200,
+  "secondary": { "item": "minecraft:sand", "count": 1, "chance": 0.15 }
+}

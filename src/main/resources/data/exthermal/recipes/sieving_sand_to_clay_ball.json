@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:sand" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:clay_ball", "count": 1, "chance": 1.0 }
+  ],
+  "energy": 1200,
+  "time": 80
+}

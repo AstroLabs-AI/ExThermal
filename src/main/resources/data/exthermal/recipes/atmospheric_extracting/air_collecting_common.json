@@ -1,0 +1,12 @@
+{
+  "type": "exthermal:atmospheric_extracting",
+  "energy": 600,
+  "time": 240,
+  "results": [
+    { "item": "minecraft:string", "count": 1, "chance": 0.30 },
+    { "item": "minecraft:feather", "count": 1, "chance": 0.30 },
+    { "item": "minecraft:snowball", "count": 1, "chance": 0.20 },
+    { "item": "minecraft:stick", "count": 1, "chance": 0.50 }
+  ],
+  "result": { "item": "minecraft:feather" }
+}

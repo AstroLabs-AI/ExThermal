@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": { "item": "exthermal:atmospheric_extractor" },
+    "title": { "translate": "advancements.exthermal.atmospheric_extractor.craft.title" },
+    "description": { "translate": "advancements.exthermal.atmospheric_extractor.craft.desc" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:story/root",
+  "criteria": {
+    "has_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": [ "exthermal:atmospheric_extractor" ] } ]
+      }
+    }
+  },
+  "rewards": {}
+}

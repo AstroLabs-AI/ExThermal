@@ -1,0 +1,10 @@
+{
+  "type": "exthermal:sieving",
+  "input": { "item": "minecraft:dirt" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:potato", "count": 1, "chance": 0.12 }
+  ],
+  "energy": 800,
+  "time": 60
+}

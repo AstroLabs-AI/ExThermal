@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IFI",
+    "RBR"
+  ],
+  "key": {
+    "I": { "tag": "forge:ingots/iron" },
+    "F": { "item": "minecraft:furnace" },
+    "R": { "item": "minecraft:stick" },
+    "B": { "item": "minecraft:charcoal" }
+  },
+  "result": {
+    "item": "exthermal:coal_generator"
+  }
+}

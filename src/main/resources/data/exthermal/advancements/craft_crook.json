@@ -1,0 +1,20 @@
+{
+  "parent": "exthermal:root",
+  "display": {
+    "icon": { "item": "exthermal:crook" },
+    "title": { "translate": "advancements.exthermal.craft_crook.title" },
+    "description": { "translate": "advancements.exthermal.craft_crook.desc" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_crook": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [ { "items": [ "exthermal:crook" ] } ]
+      }
+    }
+  }
+}

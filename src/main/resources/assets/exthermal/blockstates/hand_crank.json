@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "exthermal:block/hand_crank", "y": 270 },
+    "facing=south": { "model": "exthermal:block/hand_crank", "y": 90 },
+    "facing=west":  { "model": "exthermal:block/hand_crank", "y": 180 },
+    "facing=east":  { "model": "exthermal:block/hand_crank" }
+  }
+}

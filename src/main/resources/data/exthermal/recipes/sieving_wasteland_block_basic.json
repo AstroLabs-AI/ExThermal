@@ -1,0 +1,13 @@
+{
+  "type": "exthermal:sieving",
+  "conditions": [ { "type": "forge:mod_loaded", "modid": "wasteland" } ],
+  "input": { "item": "wasteland:wasteland_block" },
+  "mesh": { "tag": "exthermal:mesh_tier/string" },
+  "results": [
+    { "item": "minecraft:flint",  "count": 1, "chance": 0.55 },
+    { "item": "minecraft:coal",   "count": 1, "chance": 0.25 },
+    { "item": "minecraft:gravel", "count": 1, "chance": 0.25 }
+  ],
+  "energy": 1200,
+  "time": 80
+}

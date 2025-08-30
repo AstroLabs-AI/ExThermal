@@ -1,0 +1,11 @@
+{
+  "type": "exthermal:atmospheric_extracting",
+  "energy": 400,
+  "time": 200,
+  "results": [
+    { "item": "minecraft:stick",      "count": 1, "chance": 0.60 },
+    { "item": "minecraft:dead_bush",  "count": 1, "chance": 0.25 },
+    { "item": "minecraft:feather",    "count": 1, "chance": 0.10 }
+  ],
+  "result": { "item": "minecraft:stick" }
+}

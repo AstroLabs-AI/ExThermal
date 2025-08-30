@@ -1,0 +1,7 @@
+{
+  "type": "exthermal:pulverizing",
+  "input": { "item": "minecraft:rotten_flesh" },
+  "result": { "item": "minecraft:dirt", "count": 1 },
+  "energy": 600,
+  "time": 120
+}
